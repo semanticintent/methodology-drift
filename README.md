@@ -1,5 +1,6 @@
 # Methodology Drift: Measuring the Structure Within the Void
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19037257.svg)](https://doi.org/10.5281/zenodo.19037257)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Site](https://img.shields.io/badge/site-drift.cormorantforaging.dev-blue)](https://drift.cormorantforaging.dev)
 
@@ -244,7 +245,7 @@ Methodology Drift is part of the broader **Semantic Intent** methodology ecosyst
 | [CAL Runtime](https://github.com/semanticintent/cal-runtime) | Operationalizes methodology | [10.5281/zenodo.18905193](https://doi.org/10.5281/zenodo.18905193) |
 | [Cormorant Framework](https://github.com/semanticintent/cormorant-foraging-framework) | Three-dimensional foraging model | [10.5281/zenodo.18904952](https://doi.org/10.5281/zenodo.18904952) |
 | [Methodology as Infrastructure](https://github.com/semanticintent/methodology-as-infrastructure) | Methodology deployment pattern | [10.5281/zenodo.18946631](https://doi.org/10.5281/zenodo.18946631) |
-| **Methodology Drift** | Alignment gap measurement | *This repository* |
+| **Methodology Drift** | Alignment gap measurement | [10.5281/zenodo.19037257](https://doi.org/10.5281/zenodo.19037257) |
 
 ---
 

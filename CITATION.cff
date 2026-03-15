@@ -20,6 +20,7 @@ date-released: 2026-03-15
 license: CC-BY-4.0
 repository-code: "https://github.com/semanticintent/methodology-drift"
 url: "https://drift.cormorantforaging.dev"
+doi: "10.5281/zenodo.19037257"
 keywords:
   - methodology-drift
   - curiosity-gap
