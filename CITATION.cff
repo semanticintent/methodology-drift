@@ -1,0 +1,72 @@
+cff-version: 1.2.0
+message: "If you use or reference Methodology Drift in your work, please cite it as below."
+title: "Methodology Drift: Measuring the Structure Within the Void"
+abstract: >
+  Methodology Drift is a measurement framework that quantifies the alignment
+  gap between what content demonstrates (methodology score) and how content
+  performs (performance score). The framework introduces a dual-interpretation
+  model: negative gaps create curiosity (entertainment optimization), while
+  positive gaps enable unconscious absorption (educational optimization).
+  Built on Loewenstein's Information Gap Theory, the Zeigarnik Effect, and
+  cormorant foraging biomimicry, Methodology Drift operates across three
+  dimensions—ChirpIQX (urgency/sound), PerchIQX (structure/space), and
+  WakeIQX (memory/time)—to measure the structure within the void.
+authors:
+  - family-names: "Shatny"
+    given-names: "Michael"
+    orcid: "https://orcid.org/0009-0006-2011-3258"
+version: 1.0.0
+date-released: 2026-03-15
+license: CC-BY-4.0
+repository-code: "https://github.com/semanticintent/methodology-drift"
+url: "https://drift.cormorantforaging.dev"
+keywords:
+  - methodology-drift
+  - curiosity-gap
+  - information-gap-theory
+  - content-analysis
+  - dual-interpretation
+  - cormorant-foraging
+  - biomimicry
+  - semantic-intent
+  - dimensional-scoring
+  - content-optimization
+  - zeigarnik-effect
+  - measurement-framework
+references:
+  - type: article
+    authors:
+      - family-names: "Shatny"
+        given-names: "Michael"
+        orcid: "https://orcid.org/0009-0006-2011-3258"
+    title: "6D Foraging Methodology"
+    year: 2025
+    url: "https://github.com/semanticintent/6d-foraging-methodology"
+    doi: "10.5281/zenodo.18209946"
+  - type: article
+    authors:
+      - family-names: "Shatny"
+        given-names: "Michael"
+        orcid: "https://orcid.org/0009-0006-2011-3258"
+    title: "Methodology as Infrastructure"
+    year: 2026
+    url: "https://github.com/semanticintent/methodology-as-infrastructure"
+    doi: "10.5281/zenodo.18946631"
+  - type: software
+    authors:
+      - family-names: "Shatny"
+        given-names: "Michael"
+        orcid: "https://orcid.org/0009-0006-2011-3258"
+    title: "CAL Runtime"
+    year: 2026
+    url: "https://github.com/semanticintent/cal-runtime"
+    doi: "10.5281/zenodo.18905193"
+  - type: software
+    authors:
+      - family-names: "Shatny"
+        given-names: "Michael"
+        orcid: "https://orcid.org/0009-0006-2011-3258"
+    title: "Cormorant Foraging Framework"
+    year: 2026
+    url: "https://github.com/semanticintent/cormorant-foraging-framework"
+    doi: "10.5281/zenodo.18904952"
