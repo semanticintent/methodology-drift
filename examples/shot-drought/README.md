@@ -40,3 +40,7 @@ python3 analyze_release.py   # release after a void vs after any shot; team-seas
 - **Inversion baseline:** every team-game with the same score difference (clipped to ±3) at the same minute.
 - **Release baseline:** the ten minutes after any shot by a team with the same score difference at the same minute.
 - **Validation:** the method reproduces Pittsburgh's 37:00 drought in Game 1 of the 2017 Stanley Cup Final (game 2016030411).
+
+## License
+
+The scripts in this folder are licensed under the [MIT License](LICENSE). The README and results text, like the rest of Methodology Drift, are CC BY 4.0 (see the repository [LICENSE](../../LICENSE)).
