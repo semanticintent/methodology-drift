@@ -1,0 +1,63 @@
+team-games 44800 (games 22400; regular 20918, playoff 1482)
+median longest drought: real 8:18  vs random (same shot counts) 7:39
+  share beyond random 90.0th percentile: 17.58%  (chance alone: 10.0%)
+  share beyond random 99.0th percentile: 2.48%  (chance alone: 1.0%)
+  share beyond random 99.9th percentile: 0.42%  (chance alone: 0.1%)
+
+Top 15 regulation droughts, 2009-10 to now (official SOG)
+ 39:14 VAN vs DET 2026-10-22 RS start -1 end -4 final 2-5 L  team SOG 13  random median for 13 shots 13:22  beyond 100.00% of random
+ 37:00 PIT vs NSH 2017-05-29 PO start +3 end +1 final 5-3 W  team SOG 12  random median for 12 shots 13:53  beyond 99.98% of random
+ 28:34 PIT vs LAK 2026-12-17 RS start +1 end +1 final 2-3 L  team SOG 11  random median for 11 shots 14:40  beyond 98.85% of random
+ 28:34 EDM @  STL 2011-03-24 RS start +0 end -4 final 0-4 L  team SOG 12  random median for 12 shots 13:53  beyond 99.40% of random
+ 28:12 VAN @  ARI 2017-01-26 RS start +0 end +0 final 0-3 L  team SOG 19  random median for 19 shots 10:24  beyond 100.00% of random
+ 27:59 PHI @  CAR 2015-11-14 RS start +0 end -2 final 3-2 W  team SOG 18  random median for 18 shots 10:35  beyond 99.98% of random
+ 27:41 SJS @  NJD 2025-10-24 RS start +1 end -1 final 1-3 L  team SOG 17  random median for 17 shots 11:05  beyond 99.98% of random
+ 27:39 SEA vs LAK 2025-01-18 RS start +1 end +2 final 4-2 W  team SOG 22  random median for 22 shots 9:15  beyond 100.00% of random
+ 26:55 MTL @  TBL 2026-05-03 PO start +1 end +0 final 2-1 W  team SOG 9  random median for 9 shots 16:50  beyond 95.47% of random
+ 26:42 TOR @  NJD 2017-01-06 RS start +4 end +2 final 4-2 W  team SOG 14  random median for 14 shots 12:42  beyond 99.60% of random
+ 26:36 STL @  DET 2026-10-31 RS start +1 end -1 final 5-4 W  team SOG 15  random median for 15 shots 11:59  beyond 99.75% of random
+ 26:27 WSH vs BOS 2016-12-07 RS start +3 end +0 final 4-3 W  team SOG 19  random median for 19 shots 10:24  beyond 100.00% of random
+ 25:56 CBJ vs WPG 2026-04-04 RS start +1 end +1 final 1-2 L  team SOG 16  random median for 16 shots 11:32  beyond 99.88% of random
+ 25:50 TBL @  CAR 2019-10-06 RS start +2 end +1 final 3-4 L  team SOG 13  random median for 13 shots 13:22  beyond 99.20% of random
+ 25:43 DAL @  PHI 2024-01-18 RS start +0 end -2 final 1-5 L  team SOG 15  random median for 15 shots 11:59  beyond 99.65% of random
+
+Structured voids (beyond 99% of random): 1112 of 44800 = 2.5%
+state at start      n  share    won  expected from score+time   home opp SOG/20
+leading           534    48%    71%                       81%    52%       12.6
+tied              376    34%    34%                       50%    47%       11.9
+trailing          202    18%    16%                       23%    48%       11.0
+  baseline share of all droughts by start state: {'leading': '39%', 'tied': '37%', 'trailing': '24%'}
+  opponent SOG per 20 min, whole game average: 9.9
+  leading at start: lead still >0 when the drought ended 61%, won 71%
+  trailing at start: came back to win 33 of 202
+
+Release: structured voids ending by 50:00, n=762
+  all situations  shots in next 10 min after the drought: 6.72  vs teams in same score+minute: 5.10
+  5-on-5 only     shots in next 10 min after the drought: 5.14  vs teams in same score+minute: 4.02
+
+By season: SOG/team, share of structured voids, share of droughts >= 20:00
+  2009-10   29.7   2.5%   0.3%
+  2010-11   29.9   2.2%   0.3%
+  2011-12   29.2   2.8%   0.2%
+  2012-13   28.6   2.8%   0.6%
+  2013-14   29.5   2.3%   0.4%
+  2014-15   29.4   2.5%   0.3%
+  2015-16   29.2   2.6%   0.3%
+  2016-17   29.7   2.5%   0.4%
+  2017-18   31.5   2.5%   0.1%
+  2018-19   31.0   2.3%   0.2%
+  2019-20   30.9   2.4%   0.2%
+  2020-21   29.5   2.0%   0.4%
+  2021-22   31.2   2.5%   0.2%
+  2022-23   30.8   2.8%   0.3%
+  2023-24   29.9   2.7%   0.3%
+  2024-25   27.9   2.1%   0.5%
+  2025-26   27.4   2.9%   0.6%
+  2026-27   27.0   2.0%   0.7%
+team-seasons with most structured voids: [(('COL', '2010-11'), 8), (('VAN', '2021-22'), 6), (('VAN', '2018-19'), 6), (('CAR', '2009-10'), 6), (('PIT', '2023-24'), 6), (('NYR', '2016-17'), 6), (('SJS', '2025-26'), 6), (('NJD', '2024-25'), 6)]
+playoffs: structured-void share 2.4% vs regular 2.5%
+release, all situations: after void 6.72  vs after any shot, same score+minute 5.27
+release, 5-on-5 only: after void 5.14  vs after any shot, same score+minute 4.12
+voids ending in first 3 min of a period: 16% (uniform would be 15%)
+team-seasons 556: mean 1.87, variance 2.01 (Poisson/chance would have variance = mean); max 8
+season-to-season correlation of a team's void count: -0.0 pairs 521

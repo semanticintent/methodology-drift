@@ -263,7 +263,8 @@ methodology-drift/
 ├── CITATION.cff           # Machine-readable citation metadata
 ├── LICENSE                # CC BY 4.0 license
 └── examples/
-    └── gap-analysis.md    # Worked example of methodology drift analysis
+    ├── gap-analysis.md    # Worked example of methodology drift analysis
+    └── shot-drought/      # Tested case: 22,400 NHL games, chance baseline + inversion test
 ```
 
 ---
